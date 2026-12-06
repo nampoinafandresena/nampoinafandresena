@@ -1,7 +1,7 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?lines=Just+do+whatever+you+want+to+do!👾)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?lines=Just+do+whatever+you+want+to+do+...;I+guarantee+that+it's+the+best+for+you+;))](https://git.io/typing-svg)
 
-Are you ready to code today? 🤔
-- [x] YESSS! 😋
+👾
+- [x] ok 😋
 - [ ] no :(
 
 
